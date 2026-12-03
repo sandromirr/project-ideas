@@ -1,0 +1,18 @@
+Apple;52
+Banana;89
+Orange;47
+Tomato;18
+Cucumber;15
+Potato (boiled);87
+Rice (boiled);130
+Buckwheat (boiled);92
+Bread;265
+Egg;155
+Milk;42
+Yogurt;61
+Cheese;350
+Chicken breast;165
+Beef;250
+Salmon;208
+Walnuts;654
+Honey;304

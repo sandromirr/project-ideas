@@ -1,0 +1,3 @@
+Nika;Beridze;599123456
+Ana;Kapanadze;577654321
+Giorgi;Lomidze;555112233
