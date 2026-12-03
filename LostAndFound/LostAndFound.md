@@ -13,7 +13,7 @@
 
 1. **Html** და **CSS**
 2. **Bootstrap**
-3. **Flask**
+3. **Flask** ან **FastAPI**
 4. მონაცემთა ბაზა **SQLite**
 
 ### მონაცემთა ბაზა
